@@ -25,9 +25,9 @@ print(count)
 
 #guard clause
 
-score = 39
+score = 100
 
-if score > 0:
+if score > 0 and score <= 100:
     if score >= 90 and score <= 100:
         print("A+")
     elif score >= 80 and score < 90:
@@ -44,6 +44,46 @@ if score > 0:
         print("C but Just pass.")
     else:
         print("fail")
-else:
+elif score == 0:
     print("zero")
+else:
+    print("Invalid score")
+
+
+
+def accumulator(items):
+    counts = {}  
+
+    for item in items:
+        if item in counts:
+            counts[item] = counts[item] + 1
+        else:
+            counts[item] = 1
+
+    return counts
+
+items = ["apple", "banana", "cherry", "date", "elderberry", "apple", "banana", "cherry"]
+print(accumulator(items))
+
+
+
+#password tester using while loop
+
+actual_password = "abc123"
+total_try=5
+
+while total_try>=0:
+    input_password = input("Enter password:")
+    if input_password == actual_password:
+        print("logged in")
+        break
+    elif total_try > 0 and total_try <= 5:
+        total_try = total_try -1
+        print(f"you have {total_try+1} chance left.")
+    elif total_try == 0:
+        print("account locked")       
+        break 
+
+
+
 
