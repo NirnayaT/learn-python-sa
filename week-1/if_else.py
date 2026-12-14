@@ -66,7 +66,7 @@ items = ["apple", "banana", "cherry", "date", "elderberry", "apple", "banana", "
 print(accumulator(items))
 
 
-
+1
 #password tester using while loop
 
 actual_password = "abc123"
